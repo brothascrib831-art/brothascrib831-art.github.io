@@ -84,7 +84,8 @@
     .map(g => `<button type="button" data-game="${esc(g)}">${esc(g)}</button>`).join('');
 
   const quick = [
-    { label: 'AION 2 builds', q: 'aion build' },
+    { label: 'ArcheAge boss fights', q: 'boss', game: 'ArcheAge Chronicles' },
+    { label: 'Enshrouded 1.0', game: 'Enshrouded' },
     { label: 'BrothasCrib Reacts', q: 'react' },
     { label: "Dragon's Dogma 2", game: "Dragon's Dogma 2" },
     { label: 'Stream VODs', type: 'stream' }
@@ -170,7 +171,7 @@
   $('#latest-videos').innerHTML = ALL.filter(v => v.type === 'video').sort(byNew).slice(0, 6).map(card).join('');
 
   const eye = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5C6.5 5 2.7 9.3 1.5 12c1.2 2.7 5 7 10.5 7s9.3-4.3 10.5-7C21.3 9.3 17.5 5 12 5zm0 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8z"/></svg>';
-  $('#shorts-rail').innerHTML = shorts.map(v => `
+  $('#shorts-rail').innerHTML = shorts.slice().sort(byNew).slice(0, 30).map(v => `
     <a class="card card--short" ${link(v)}>
       <span class="card__media">${img(v)}<span class="short-views">${eye}${fmt(v.views)}</span><span class="play"></span></span>
       <span class="card__title">${esc(v.title)}</span>
@@ -259,7 +260,7 @@
     const list = results();
     const shown = list.slice(0, state.limit);
     $('#lib-grid').innerHTML = shown.length ? shown.map(card).join('')
-      : `<p class="empty">No uploads match <strong>&ldquo;${esc(state.q)}&rdquo;</strong>${state.game ? ` in ${esc(state.game)}` : ''}. Try a game name like AION 2, or clear the filters.</p>`;
+      : `<p class="empty">No uploads match <strong>&ldquo;${esc(state.q)}&rdquo;</strong>${state.game ? ` in ${esc(state.game)}` : ''}. Try a game name like ArcheAge or Enshrouded, or clear the filters.</p>`;
     $('#lib-count').textContent = list.length ? `Showing ${shown.length} of ${list.length}` : 'No matches';
     $('#lib-more').hidden = shown.length >= list.length;
   }

@@ -14,10 +14,10 @@ window.BC_SITE = {
   streamDays: [1, 6, 0],
 
   // Big cards under the hero (must match a "game" name in data.js)
-  featuredGames: ["AION 2", "Dragon's Dogma 2", "Monster Hunter Wilds", "Chrono Odyssey"],
+  featuredGames: ["ArcheAge Chronicles", "Enshrouded", "Monster Hunter Wilds", "Dragon's Dogma 2"],
 
   // The gold strip under the top bar
-  trending: ["ArcheAge Chronicles", "Dragon's Dogma 2", "AION 2", "Monster Hunter Wilds", "Baldur's Gate 3", "Destiny 2", "Crimson Desert", "Chrono Odyssey"],
+  trending: ["ArcheAge Chronicles", "Enshrouded", "CRYO", "Kingmakers", "Dragon's Dogma 2", "Monster Hunter Wilds", "AION 2", "Chrono Odyssey", "Crimson Desert"],
 
   partners: ["SwanDogg", "Neeks831", "AH C0ry", "Mason4885", "Curry so Sweet", "Shy_Guy"],
   platforms: ["Xbox Series X|S", "PC"]
